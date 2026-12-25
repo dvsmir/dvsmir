@@ -6,9 +6,9 @@
 
 ### What I build
 
-I adopted spec-driven development, all my tools are built with the [OpenSpec](https://github.com/Fission-AI/OpenSpec).
+I adopted spec-driven development: my tools start with a spec, and the newest ones are built with [OpenSpec](https://github.com/Fission-AI/OpenSpec).
 
-Recent personal projects pinned here are all built with it.
+My recent personal projects are pinned here.
 
 ### Get in touch
 
